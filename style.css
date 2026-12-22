@@ -410,3 +410,33 @@ footer p {
     }
 
 }
+
+/* FIX MOBILE HEADER NAVIGATION */
+
+@media screen and (max-width: 600px) {
+
+    nav ul {
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
+        justify-content: space-around !important;
+        align-items: center !important;
+        gap: 3px !important;
+        padding: 8px 4px !important;
+        margin: 0 !important;
+    }
+
+    nav ul li {
+        flex: 0 1 auto !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    nav ul li a {
+        font-size: 12px !important;
+        padding: 9px 6px !important;
+        white-space: nowrap !important;
+        display: block !important;
+    }
+
+}
